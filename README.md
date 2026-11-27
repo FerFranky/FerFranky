@@ -1,27 +1,41 @@
-# Fernando Olmos Lovera
+<a href="https://ferfranky.github.io/">
+  <img src="assets/terminal-profile.png" width="1280" alt="Fernando Olmos Lovera. Desarrollador de software especializado en backend con Laravel y agentes de IA.">
+</a>
 
-**Desarrollador de software | Backend con Laravel y agentes de IA**
+**[Abrir portafolio ↗](https://ferfranky.github.io/)** · **[LinkedIn ↗](https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/)**
 
-Tengo siete años de experiencia construyendo aplicaciones web, APIs y microservicios. Desarrollo agentes de IA para estructurar incidencias, implementar cambios y validar entregas mediante pruebas automatizadas.
+## `$ whoami`
 
-[Ver mi portafolio](https://ferfranky.github.io/) · [LinkedIn](https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/)
+Desarrollador de software con siete años de experiencia en aplicaciones web, APIs y microservicios. Construyo servicios con Laravel y desarrollo agentes de IA para estructurar incidencias, implementar cambios y validar entregas con pruebas automatizadas.
 
-## Proyectos destacados
+## `$ ls projects/`
 
 | Proyecto | Qué construí |
-| --- | --- |
-| [Radar Mazahua](https://radarmazahua.com/) | Plataforma de noticias regionales en producción. Procesa fuentes RSS, redacta notas con Groq y automatiza su publicación con el agente Muse. |
-| [Orbi CV](https://cv.orbi-space.com/) | Agente conversacional que recopila la trayectoria del usuario y genera un CV adaptado con Groq. En desarrollo. |
-| [Foodball Go](https://ferfranky.github.io/foodball-go-site/) | Videojuego desarrollado con asistencia de agentes de IA. |
-| [Clean Architecture Example](https://github.com/FerFranky/clean-architecture-example) | Ejemplo en Laravel con casos de uso, repositorios e inyección de dependencias. |
-| Orbi Code Agents | CLI que estandariza el análisis, la implementación y la validación de incidencias con agentes configurados por proyecto. |
+| :--- | :--- |
+| [**Radar Mazahua**](https://radarmazahua.com/) | Plataforma de noticias regionales en producción. Lee fuentes RSS, redacta notas con Groq y publica mediante el agente Muse. |
+| [**Orbi CV**](https://cv.orbi-space.com/) | Agente conversacional que recopila la trayectoria del usuario y genera un CV adaptado con Groq. En desarrollo. |
+| [**Foodball Go**](https://ferfranky.github.io/foodball-go-site/) | Videojuego desarrollado con asistencia de agentes de IA. |
+| [**Clean Architecture Example**](https://github.com/FerFranky/clean-architecture-example) | Ejemplo en Laravel con casos de uso, repositorios e inyección de dependencias. |
+| **Orbi Code Agents** | CLI para estandarizar el análisis, la implementación y la validación de incidencias con agentes configurados por proyecto. |
 
-## Experiencia
+## `$ cat stack.yml`
 
-- **EnviaFlores** · Migré reglas del carrito de CakePHP a Laravel con FrankenPHP y Octane. Impulsé el procesamiento asíncrono con Kafka y la adopción de TDD, con flujos asistidos por Groq, Codex y Claude.
-- **Afirma Solutions** · Desarrollé microservicios en Laravel e integré Zoom para una plataforma de cursos.
+```yaml
+backend:         [PHP, Laravel, FrankenPHP, Octane]
+frontend:        [Vue.js, React, React Native]
+datos:           [MySQL, PostgreSQL, Redis]
+eventos:         [Kafka]
+agentes:         [Groq, Claude, Codex]
+pruebas:         [TDD, Playwright, Locust]
+observabilidad:  [Sentry, Grafana]
+```
+
+## `$ git log --oneline` · Experiencia
+
+- **EnviaFlores** · Migré reglas del carrito de CakePHP a Laravel, impulsé el procesamiento asíncrono con Kafka y promoví TDD y la validación de entregas con agentes de IA.
+- **Afirma Solutions** · Desarrollé microservicios en Laravel e integré Zoom en una plataforma de cursos.
 - **Panamotors Trucks** · Lideré el desarrollo de un ERP con React y construí módulos administrativos en Vue.js para Incognitrade.
 - **Kasu** · Desarrollé aplicaciones financieras y APIs internas con Laravel.
 - **Trabajo independiente** · Desarrollé soluciones a medida en PHP y Java, incluidos sistemas de punto de venta.
 
-**Tecnologías** · PHP, Laravel, Vue.js, React, Kafka, Redis, MySQL, Playwright, Locust, Sentry y Grafana.
+[Ver la trayectoria completa ↗](https://ferfranky.github.io/#experiencia)
