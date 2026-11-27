@@ -14,6 +14,7 @@ Desarrollador de software con siete años de experiencia en aplicaciones web, AP
 | :--- | :--- |
 | [**Radar Mazahua**](https://radarmazahua.com/) | Plataforma de noticias regionales en producción. Lee fuentes RSS, redacta notas con Groq y publica mediante el agente Muse. |
 | [**Orbi CV**](https://cv.orbi-space.com/) | Agente conversacional que recopila la trayectoria del usuario y genera un CV adaptado con Groq. En desarrollo. |
+| [**GeoTraceX**](https://play.google.com/store/apps/details?id=com.ferfrankydev.geotracex) | App de Android publicada en Google Play. Usa el GPS para registrar coordenadas y calcular áreas y perímetros de terrenos en tiempo real. |
 | [**Foodball Go**](https://ferfranky.github.io/foodball-go-site/) | Videojuego desarrollado con asistencia de agentes de IA. |
 | [**Clean Architecture Example**](https://github.com/FerFranky/clean-architecture-example) | Ejemplo en Laravel con casos de uso, repositorios e inyección de dependencias. |
 | **Orbi Code Agents** | CLI para estandarizar el análisis, la implementación y la validación de incidencias con agentes configurados por proyecto. |
