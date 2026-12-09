@@ -4,14 +4,12 @@
   </a>
 </p>
 
-<div align="center">
-
-[![Portafolio](https://img.shields.io/badge/%E2%96%B6_Portafolio_Web-ferfranky.github.io-14B8A6?style=for-the-badge&labelColor=080D12)](https://ferfranky.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fernando_Olmos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/)
-[![Email](https://img.shields.io/badge/Email-fol9602%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fol9602@gmail.com)
-![Modalidad](https://img.shields.io/badge/Disponible-Remoto_e_H%C3%ADbrido-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-</div>
+<p align="center">
+  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Portafolio Web — ferfranky.github.io" height="40" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="LinkedIn — Fernando Olmos" height="40" /></a>&nbsp;
+  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Email — fol9602@gmail.com" height="40" /></a>&nbsp;
+  <img src="assets/btn-status.svg" alt="Disponible — Remoto e híbrido" height="40" />
+</p>
 
 ---
 
@@ -303,9 +301,11 @@ timeline
 
 **Disponible para oportunidades remotas e híbridas** como Senior Software Engineer, AI Agents / Automation Engineer, Back-End / Full Stack o Technical Lead.
 
-[![Portafolio](https://img.shields.io/badge/Explorar_Portafolio_Interactivo-14B8A6?style=for-the-badge&logo=githubpages&logoColor=white)](https://ferfranky.github.io/)
-[![LinkedIn](https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/)
-[![Email](https://img.shields.io/badge/Escribir_Correo-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fol9602@gmail.com)
+<p align="center">
+  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Explorar Portafolio Interactivo" height="40" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="Conectar en LinkedIn" height="40" /></a>&nbsp;
+  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Escribir Correo" height="40" /></a>
+</p>
 
 <sub>Estado de México · Español nativo · Inglés técnico · <a href="mailto:fol9602@gmail.com">fol9602@gmail.com</a></sub>
 
