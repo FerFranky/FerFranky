@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Portafolio Web — ferfranky.github.io" height="40" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="LinkedIn — Fernando Olmos" height="40" /></a>&nbsp;
-  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Email — fol9602@gmail.com" height="40" /></a>&nbsp;
-  <img src="assets/btn-status.svg" alt="Disponible — Remoto e híbrido" height="40" />
+  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Portafolio — ferfranky.github.io" height="32" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="32" /></a>&nbsp;
+  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Email — fol9602@gmail.com" height="32" /></a>&nbsp;
+  <img src="assets/btn-status.svg" alt="Disponible — Remoto e híbrido" height="32" />
 </p>
 
 ---
@@ -302,9 +302,9 @@ timeline
 **Disponible para oportunidades remotas e híbridas** como Senior Software Engineer, AI Agents / Automation Engineer, Back-End / Full Stack o Technical Lead.
 
 <p align="center">
-  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Explorar Portafolio Interactivo" height="40" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="Conectar en LinkedIn" height="40" /></a>&nbsp;
-  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Escribir Correo" height="40" /></a>
+  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Explorar Portafolio Interactivo" height="32" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="Conectar en LinkedIn" height="32" /></a>&nbsp;
+  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Escribir Correo" height="32" /></a>
 </p>
 
 <sub>Estado de México · Español nativo · Inglés técnico · <a href="mailto:fol9602@gmail.com">fol9602@gmail.com</a></sub>
