@@ -70,14 +70,9 @@ calidad:    [TDD, PHPUnit, Playwright, Locust, Sentry, Grafana, Docker]
 
 Integro agentes de IA como un **flujo de ingeniería estructurado, reproducible y verificable**, donde el análisis, la implementación y la validación están desacoplados y cada entrega conserva evidencia de pruebas.
 
-```mermaid
-flowchart LR
-  I["📋 Issue"] --> C["🔎 Canonizador<br/>Groq · criterios"]
-  C --> W["🛠️ Implementador<br/>Codex · entorno aislado"]
-  W --> V["✅ Validador<br/>Antigravity / Claude"]
-  V -.->|Ajustes| W
-  V -->|PASS + evidencia| D["🚀 Entrega verificada"]
-```
+<p align="center">
+  <img src="assets/ai-workflow.svg" alt="Flujo AI-First en 3 etapas desacopladas: Issue de GitHub → Canonizador (Groq) → Implementador (OpenAI Codex) → Validador independiente (Antigravity / Claude) → Entrega verificada" width="100%" />
+</p>
 
 | Frente | Cómo lo aplico |
 |---|---|

@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 326" width="1160" height="326" role="img" aria-label="Flujo AI-First de Fernando Olmos: Issue de GitHub, Canonizador Groq, Implementador Codex, Validador independiente Antigravity o Claude y entrega verificada">
+  <defs>
+    <linearGradient id="wf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b11"/>
+      <stop offset="50%" stop-color="#09151d"/>
+      <stop offset="100%" stop-color="#0a111f"/>
+    </linearGradient>
+    <radialGradient id="wf-glow-c" cx="35%" cy="35%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060b11" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wf-glow-t" cx="72%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060b11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card-c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1f2f"/>
+      <stop offset="100%" stop-color="#0a141e"/>
+    </linearGradient>
+    <linearGradient id="card-t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c2426"/>
+      <stop offset="100%" stop-color="#09171a"/>
+    </linearGradient>
+    <linearGradient id="card-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22190c"/>
+      <stop offset="100%" stop-color="#13100b"/>
+    </linearGradient>
+    <linearGradient id="pass-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <marker id="arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+    </marker>
+    <clipPath id="wf-clip">
+      <rect width="1160" height="326" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#wf-clip)">
+    <!-- Canvas & glows -->
+    <rect width="1160" height="326" fill="url(#wf-bg)"/>
+    <rect width="1160" height="326" fill="url(#wf-glow-c)"/>
+    <rect width="1160" height="326" fill="url(#wf-glow-t)"/>
+
+    <!-- Subtle diagonal accents -->
+    <g opacity="0.07" stroke="#5eead4" stroke-width="1">
+      <line x1="120" y1="326" x2="420" y2="0"/>
+      <line x1="420" y1="326" x2="720" y2="0"/>
+      <line x1="720" y1="326" x2="1020" y2="0"/>
+    </g>
+
+    <!-- Header bar -->
+    <g transform="translate(32, 24)">
+      <circle cx="8" cy="8" r="4" fill="#2dd4bf"/>
+      <text x="22" y="12" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#5eead4" letter-spacing="1.2">ORBI CODE AGENTS · PIPELINE AI-FIRST EN 3 ETAPAS DESACOPLADAS</text>
+      <rect x="822" y="-5" width="274" height="24" rx="12" fill="#0d1c27" stroke="#22384c"/>
+      <text x="959" y="10.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#94a3b8">ENTORNOS AISLADOS · CERO AUTOVALIDACIÓN</text>
+    </g>
+
+    <!-- =====================================================
+         STAGE 0: INPUT (GITHUB ISSUE + AGENTS.MD)
+         ===================================================== -->
+    <g transform="translate(32, 68)">
+      <rect width="186" height="148" rx="14" fill="#0c1520" stroke="#283b4e" stroke-width="1.4"/>
+      <rect x="0" y="0" width="186" height="4" rx="2" fill="#64748b"/>
+      <text x="16" y="30" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="0.8">ENTRADA</text>
+      <text x="16" y="56" font-family="'Sora', system-ui, sans-serif" font-size="17" font-weight="800" fill="#f1f5f9">Issue de GitHub</text>
+      <text x="16" y="80" font-family="'Inter', system-ui, sans-serif" font-size="12" fill="#94a3b8">Lee el contexto del repo</text>
+      <text x="16" y="98" font-family="'Inter', system-ui, sans-serif" font-size="12" fill="#94a3b8">desde su contrato local.</text>
+      <rect x="16" y="114" width="154" height="22" rx="6" fill="#132130" stroke="#283e54"/>
+      <text x="93" y="129" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#cbd5e1">AGENTS.md + issue</text>
+    </g>
+
+    <!-- Connector 0 -> 1 -->
+    <line x1="218" y1="142" x2="254" y2="142" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-c)"/>
+
+    <!-- =====================================================
+         STAGE 1: CANONIZADOR (GROQ)
+         ===================================================== -->
+    <g transform="translate(262, 68)">
+      <rect width="248" height="148" rx="14" fill="url(#card-c)" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+      <rect x="0" y="0" width="248" height="4" rx="2" fill="#38bdf8"/>
+      <rect x="16" y="18" width="26" height="20" rx="6" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.6"/>
+      <text x="29" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#7dd3fc">01</text>
+      <rect x="178" y="18" width="54" height="20" rx="10" fill="#38bdf8" fill-opacity="0.14"/>
+      <text x="205" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#7dd3fc">GROQ</text>
+
+      <text x="16" y="62" font-family="'Sora', system-ui, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">Canonizador</text>
+      <text x="16" y="84" font-family="'Inter', system-ui, sans-serif" font-size="12.2" fill="#cbd5e1">Verifica alcance, descompone</text>
+      <text x="16" y="101" font-family="'Inter', system-ui, sans-serif" font-size="12.2" fill="#cbd5e1">tareas y define criterios medibles.</text>
+
+      <rect x="16" y="114" width="216" height="22" rx="6" fill="#091520" stroke="#1e3c54"/>
+      <text x="124" y="129" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#7dd3fc">→ CanonicalIssue.json</text>
+    </g>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="510" y1="142" x2="546" y2="142" stroke="#2dd4bf" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-t)"/>
+
+    <!-- =====================================================
+         STAGE 2: IMPLEMENTADOR (CODEX)
+         ===================================================== -->
+    <g transform="translate(554, 68)">
+      <rect width="262" height="148" rx="14" fill="url(#card-t)" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="0" y="0" width="262" height="4" rx="2" fill="#2dd4bf"/>
+      <rect x="16" y="18" width="26" height="20" rx="6" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-opacity="0.65"/>
+      <text x="29" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#5eead4">02</text>
+      <rect x="148" y="18" width="98" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.14"/>
+      <text x="197" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#5eead4">OPENAI CODEX</text>
+
+      <text x="16" y="62" font-family="'Sora', system-ui, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">Implementador</text>
+      <text x="16" y="84" font-family="'Inter', system-ui, sans-serif" font-size="12.2" fill="#cbd5e1">Clona en entorno aislado, aplica</text>
+      <text x="16" y="101" font-family="'Inter', system-ui, sans-serif" font-size="12.2" fill="#cbd5e1">TDD y genera commit limpio.</text>
+
+      <rect x="16" y="114" width="230" height="22" rx="6" fill="#071719" stroke="#1b4340"/>
+      <text x="131" y="129" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#5eead4">→ ImplementationResult.json</text>
+    </g>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="816" y1="142" x2="852" y2="142" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-a)"/>
+
+    <!-- =====================================================
+         STAGE 3: VALIDADOR INDEPENDIENTE (ANTIGRAVITY / CLAUDE)
+         ===================================================== -->
+    <g transform="translate(860, 68)">
+      <rect width="268" height="148" rx="14" fill="url(#card-a)" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="0" y="0" width="268" height="4" rx="2" fill="#f59e0b"/>
+      <rect x="16" y="18" width="26" height="20" rx="6" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-opacity="0.65"/>
+      <text x="29" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#fcd34d">03</text>
+      <rect x="114" y="18" width="138" height="20" rx="10" fill="#f59e0b" fill-opacity="0.14"/>
+      <text x="183" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700" fill="#fcd34d">ANTIGRAVITY / CLAUDE</text>
+
+      <text x="16" y="62" font-family="'Sora', system-ui, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">Validador</text>
+      <text x="16" y="84" font-family="'Inter', system-ui, sans-serif" font-size="12.2" fill="#e2d5c3">Audita diff, corre smoke HTTP,</text>
+      <text x="16" y="101" font-family="'Inter', system-ui, sans-serif" font-size="12.2" fill="#e2d5c3">pruebas y guarda evidencia real.</text>
+
+      <!-- Verdicts row -->
+      <rect x="16" y="114" width="76" height="22" rx="6" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf"/>
+      <text x="54" y="129" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#5eead4">PASS ✓</text>
+
+      <rect x="100" y="114" width="60" height="22" rx="6" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-opacity="0.7"/>
+      <text x="130" y="129" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#fcd34d">FAIL</text>
+
+      <rect x="168" y="114" width="84" height="22" rx="6" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.6"/>
+      <text x="210" y="129" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700" fill="#c7d2fe">HUMAN</text>
+    </g>
+
+    <!-- Curved feedback loop from Stage 3 (FAIL) back to Stage 2 -->
+    <path d="M 990 216 C 990 250, 685 250, 685 224" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr-a)"/>
+    <rect x="744" y="232" width="186" height="22" rx="11" fill="#18120a" stroke="#f59e0b" stroke-opacity="0.65"/>
+    <text x="837" y="246.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#fcd34d">↺ FAIL · corrige y reintenta</text>
+
+    <!-- Bottom Outcome & Evidence Bar -->
+    <g transform="translate(32, 272)">
+      <rect width="1096" height="36" rx="10" fill="#0b1721" stroke="#1e3545"/>
+      <!-- Verified delivery pill -->
+      <rect x="8" y="6" width="248" height="24" rx="7" fill="url(#pass-grad)"/>
+      <text x="132" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800" fill="#04181a">✓ ENTREGA VERIFICADA CON EVIDENCIA</text>
+
+      <!-- Verification pillars -->
+      <g font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">
+        <text x="278" y="22"><tspan fill="#5eead4" font-weight="700">●</tspan> TDD + PHPUnit</text>
+        <text x="418" y="22"><tspan fill="#38bdf8" font-weight="700">●</tspan> Smoke HTTP por liberación</text>
+        <text x="634" y="22"><tspan fill="#fbbf24" font-weight="700">●</tspan> Carga con Locust</text>
+        <text x="798" y="22"><tspan fill="#a5b4fc" font-weight="700">●</tspan> Playwright E2E + Sentry/Grafana</text>
+      </g>
+    </g>
+
+    <!-- Outer frame -->
+    <rect x="1" y="1" width="1158" height="324" rx="17" fill="none" stroke="#1d3244" stroke-width="1.8"/>
+  </g>
+</svg>
