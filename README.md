@@ -13,60 +13,43 @@
 
 ---
 
-## 🚀 Sobre mí
+## Sobre mí
 
-<img align="right" src="assets/fernando-retrato-circular.png" width="164" alt="Retrato de Fernando Olmos Lovera" />
+> **AI Agents & Automation · Senior Software Engineer · Full Stack & Back-End (PHP / Laravel) · Technical Lead · Software Architecture**
 
-**AI Agents & Automation · Senior Software Engineer · Full Stack & Back-End (PHP / Laravel) · Technical Lead · Software Architecture**
+Ingeniero en Sistemas Computacionales con **más de 7 años de experiencia** diseñando plataformas web de alta concurrencia, sistemas **SaaS multi-tenant**, aplicaciones móviles y flujos de ingeniería **AI-First** respaldados por pruebas automatizadas.
 
-Ingeniero en Sistemas Computacionales con **más de 7 años de experiencia** construyendo plataformas web, microservicios, APIs REST, aplicaciones móviles y flujos de ingeniería **AI-First** con pruebas automatizadas.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⚡ Alta concurrencia y arquitectura</b><br/><br/>
+      En <b>EnviaFlores.com</b> migré reglas del carrito y backend de ventas de CakePHP a <b>Laravel + FrankenPHP + Octane</b>, optimicé MySQL, caché selectivo en Redis y eventos <b>Kafka</b> (<b>3–4 s → 600–800 ms</b>), e impulsé propuestas arquitectónicas clave para escalabilidad.
+    </td>
+    <td width="50%" valign="top">
+      <b>🤖 Cultura AI-First y testing</b><br/><br/>
+      Promoví la adopción de <b>TDD</b>, pruebas de carga (<b>Locust</b>) y flujos con agentes (<b>Groq, Codex, Claude, Antigravity</b>). Diseño orquestadores propios (<b>Orbi Code Agents</b>) y productos con LLMs en producción y beta (<b>Radar Mazahua</b>, <b>Orbi CV</b>).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🌐 SaaS multi-tenant y desarrollo móvil</b><br/><br/>
+      Implementé cerca del <b>90 %</b> de una plataforma <b>ISP multi-tenant</b> (en beta, con tenants aislados y Cloudflare), aporté al <b>POS multi-tenant</b> y desarrollé su base móvil en React Native, además de <b>Aurora Trading Mobile</b>.
+    </td>
+    <td width="50%" valign="top">
+      <b>👥 Liderazgo técnico e investigación</b><br/><br/>
+      Lideré a <b>3 desarrolladores</b> en <b>Panamotors Trucks</b> (ERP en React + <b>Incognitrade</b> en Vue.js y app móvil Ionic/React Native) y soy coautor de una <a href="https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf">publicación científica en Deep Learning (CNN, 2019)</a>.
+    </td>
+  </tr>
+</table>
 
-- 🛒 **E-commerce de alta concurrencia (EnviaFlores.com):** migré reglas del carrito y backend de ventas de CakePHP a microservicios en **Laravel + FrankenPHP + Octane**, optimicé consultas MySQL, caché selectivo en Redis y eventos asíncronos con **Kafka** (reduciendo procesos clave de **3–4 s a 600–800 ms**), e impulsé la adopción de **cultura de testing**, **cultura AI-First** y decisiones arquitectónicas para escalabilidad.
-- 🌐 **Plataformas SaaS multi-tenant:** implementé cerca del **90 %** de una plataforma **ISP multi-tenant** (actualmente en beta, desde la definición hasta la operación con tenants aislados y Cloudflare) y participé en el desarrollo multi-tenant y la base móvil en React Native de un **POS multi-tenant**.
-- 👥 **Liderazgo técnico:** lideré un equipo de **3 desarrolladores** en Panamotors Trucks (ERP en React) e implementé el panel web y dos versiones de la app móvil de Incognitrade (Ionic/Angular y React Native).
-- 🤖 **Ingeniería con agentes de IA:** diseño orquestadores propios (**Orbi Code Agents**), adapto herramientas creativas multi-agente (**Codex** y **Antigravity**) y construyo productos con LLMs en producción y beta (**Radar Mazahua**, **Orbi CV**).
-- 📄 **Investigación aplicada:** coautor del artículo [*"Clasificador de plantas medicinales por medio de Deep Learning"*](https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf) (*Research in Computing Science*, 2019).
-
-<br clear="right" />
-
-```php
-<?php
-
-namespace FerFranky;
-
-final class FernandoOlmos extends Engineer
-{
-    public array $roles = [
-        'AI Agents & Automation',
-        'Senior Software Engineer',
-        'Full Stack & Back-End (PHP / Laravel)',
-        'Technical Lead',
-        'Software Architecture',
-    ];
-
-    public string $modalidad = 'Remoto e híbrido · Estado de México';
-
-    public function stack(): array
-    {
-        return [
-            'backend'  => ['PHP 8', 'Laravel', 'FrankenPHP', 'Octane', 'CakePHP', 'Python'],
-            'datos'    => ['MySQL', 'PostgreSQL', 'Redis', 'Kafka', 'Docker', 'Cloudflare'],
-            'frontend' => ['Vue.js', 'Inertia', 'React', 'React Native', 'Expo', 'TypeScript'],
-            'ia'       => ['Groq', 'OpenAI Codex', 'Claude', 'Antigravity', 'agentes'],
-            'calidad'  => ['TDD', 'PHPUnit', 'Playwright', 'Locust', 'Sentry', 'Grafana'],
-        ];
-    }
-
-    public function principios(): array
-    {
-        return [
-            'Arquitectura escalable y decisiones respaldadas con métricas reales.',
-            'Cultura de testing: TDD, pruebas unitarias, de contrato, humo HTTP y carga.',
-            'Cultura AI-First con roles desacoplados: canonizar, implementar y validar con evidencia.',
-            'Aislamiento estricto por tenant y cero compromisos en seguridad.',
-        ];
-    }
-}
+```yaml
+# profile.yml
+roles:      [AI Agents & Automation, Senior Software Engineer, Full Stack / Back-End, Tech Lead]
+modalidad:  Remoto e híbrido · Estado de México
+core:       [PHP 8, Laravel, FrankenPHP, Octane, MySQL, PostgreSQL, Redis, Kafka]
+web_mobile: [Vue.js, Inertia, React, React Native, Expo, TypeScript]
+ai_agents:  [Groq, OpenAI Codex, Claude, Antigravity, Orbi Code Agents]
+calidad:    [TDD, PHPUnit, Playwright, Locust, Sentry, Grafana, Docker]
 ```
 
 ## 📊 En números
