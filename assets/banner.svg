@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Fernando Olmos Lovera — AI Agents &amp; Automation, Senior Software Engineer, Full Stack &amp; Back-End (PHP / Laravel), Technical Lead">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c11"/>
+      <stop offset="55%" stop-color="#0b131c"/>
+      <stop offset="100%" stop-color="#081118"/>
+    </linearGradient>
+    <radialGradient id="glow-teal" cx="84%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#14b8a6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="12%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b2836" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111b26"/>
+      <stop offset="100%" stop-color="#0b121a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base + Grid + Ambient Glows -->
+  <rect width="1200" height="310" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="310" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="310" rx="18" fill="url(#glow-teal)"/>
+  <rect width="1200" height="310" rx="18" fill="url(#glow-cyan)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="17.5" fill="none" stroke="#1f3042" stroke-width="1.5"/>
+
+  <!-- Left Column: Identity -->
+  <g transform="translate(48, 38)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="322" height="28" rx="14" fill="#2dd4bf" fill-opacity="0.1" stroke="#2dd4bf" stroke-opacity="0.4"/>
+    <circle cx="16" cy="14" r="4.5" fill="#2dd4bf"/>
+    <text x="29" y="18.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#5eead4">~/ferfranky · disponible · remoto e híbrido</text>
+
+    <!-- Name -->
+    <text x="0" y="86" font-family="'Sora', 'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#f1f5f9">Fernando Olmos Lovera</text>
+
+    <!-- Role line with accent bar -->
+    <rect x="0" y="102" width="48" height="3.5" rx="2" fill="url(#title-accent)"/>
+    <text x="60" y="110" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" fill="#99f6e4">AI Agents &amp; Automation · Senior Full Stack &amp; Back-End · Tech Lead</text>
+
+    <!-- Tagline -->
+    <text x="0" y="146" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="15.5" fill="#94a3b8">7+ años construyendo plataformas SaaS multi-tenant, e-commerce de alta concurrencia</text>
+    <text x="0" y="168" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="15.5" fill="#94a3b8">y flujos de ingeniería AI-First con pruebas automatizadas y evidencia verificable.</text>
+
+    <!-- Stack Pills -->
+    <g transform="translate(0, 194)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="500">
+      <rect x="0" y="0" width="96" height="30" rx="8" fill="#101b27" stroke="#223548"/>
+      <text x="48" y="19.5" text-anchor="middle" fill="#e2e8f0">PHP / Laravel</text>
+
+      <rect x="106" y="0" width="94" height="30" rx="8" fill="#101b27" stroke="#223548"/>
+      <text x="153" y="19.5" text-anchor="middle" fill="#e2e8f0">Vue · React</text>
+
+      <rect x="210" y="0" width="110" height="30" rx="8" fill="#101b27" stroke="#223548"/>
+      <text x="265" y="19.5" text-anchor="middle" fill="#e2e8f0">React Native</text>
+
+      <rect x="330" y="0" width="112" height="30" rx="8" fill="#101b27" stroke="#223548"/>
+      <text x="386" y="19.5" text-anchor="middle" fill="#38bdf8">Kafka · Redis</text>
+
+      <rect x="452" y="0" width="166" height="30" rx="8" fill="#13252a" stroke="#2dd4bf" stroke-opacity="0.5"/>
+      <text x="535" y="19.5" text-anchor="middle" fill="#5eead4">Codex · Claude · Groq</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Orbi Agent Pipeline Card -->
+  <g transform="translate(736, 32)">
+    <rect width="416" height="246" rx="14" fill="url(#card-bg)" stroke="#233447" stroke-width="1.2"/>
+    <!-- Window Bar -->
+    <rect width="416" height="34" rx="14" fill="#0d1620"/>
+    <rect y="20" width="416" height="14" fill="#0d1620"/>
+    <line x1="0" y1="34" x2="416" y2="34" stroke="#1e2d3d" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4.5" fill="#f87171" fill-opacity="0.75"/>
+    <circle cx="34" cy="17" r="4.5" fill="#fbbf24" fill-opacity="0.75"/>
+    <circle cx="50" cy="17" r="4.5" fill="#34d399" fill-opacity="0.75"/>
+    <text x="70" y="21" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#64748b">orbi-agents · pipeline.yml</text>
+
+    <!-- Connector line -->
+    <line x1="40" y1="68" x2="40" y2="180" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Stage 1 -->
+    <g transform="translate(22, 48)">
+      <circle cx="18" cy="18" r="10" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="18" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#7dd3fc">1</text>
+      <rect x="40" y="2" width="332" height="34" rx="8" fill="#131f2d" stroke="#23364b"/>
+      <text x="54" y="18" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#7dd3fc">Canonizador · Groq</text>
+      <text x="54" y="31" font-family="'Inter', sans-serif" font-size="10.5" fill="#94a3b8">estructura issue y criterios verificables</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(22, 98)">
+      <circle cx="18" cy="18" r="10" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="1.5"/>
+      <text x="18" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#5eead4">2</text>
+      <rect x="40" y="2" width="332" height="34" rx="8" fill="#131f2d" stroke="#23364b"/>
+      <text x="54" y="18" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#5eead4">Implementador · Codex</text>
+      <text x="54" y="31" font-family="'Inter', sans-serif" font-size="10.5" fill="#94a3b8">entorno aislado + TDD + contrato limpio</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(22, 148)">
+      <circle cx="18" cy="18" r="10" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="18" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#fcd34d">3</text>
+      <rect x="40" y="2" width="332" height="34" rx="8" fill="#131f2d" stroke="#2dd4bf" stroke-opacity="0.5"/>
+      <text x="54" y="18" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#fcd34d">Validador · Antigravity / Claude</text>
+      <text x="54" y="31" font-family="'Inter', sans-serif" font-size="10.5" fill="#94a3b8">smoke HTTP · Locust · evidencia local</text>
+      <rect x="308" y="9" width="54" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.15" stroke="#2dd4bf" stroke-opacity="0.55"/>
+      <text x="335" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#5eead4">PASS ✓</text>
+    </g>
+
+    <!-- Footer Metrics Strip inside Card -->
+    <line x1="16" y1="204" x2="400" y2="204" stroke="#1e2d3d" stroke-width="1"/>
+    <text x="208" y="228" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">
+      <tspan fill="#5eead4" font-weight="700">3–4s → 600ms</tspan> EnviaFlores  ·  <tspan fill="#7dd3fc" font-weight="700">90%</tspan> ISP SaaS  ·  <tspan fill="#fcd34d" font-weight="700">7+ años</tspan>
+    </text>
+  </g>
+</svg>

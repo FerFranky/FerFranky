@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Optimización de latencia en EnviaFlores: de 3-4 segundos a 600-800 milisegundos">
+  <defs>
+    <linearGradient id="bg-ef" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091018"/>
+      <stop offset="100%" stop-color="#0d1722"/>
+    </linearGradient>
+    <linearGradient id="bar-old" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="bar-new" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg-ef)"/>
+  <!-- Grid lines -->
+  <g stroke="#1b2938" stroke-width="1">
+    <line x1="64" y1="90" x2="590" y2="90" stroke-dasharray="4 4"/>
+    <line x1="64" y1="155" x2="590" y2="155" stroke-dasharray="4 4"/>
+    <line x1="64" y1="220" x2="590" y2="220" stroke-dasharray="4 4"/>
+    <line x1="64" y1="285" x2="590" y2="285"/>
+  </g>
+  <!-- Y axis labels -->
+  <g font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b" text-anchor="end">
+    <text x="54" y="94">4.0s</text>
+    <text x="54" y="159">2.5s</text>
+    <text x="54" y="224">1.0s</text>
+    <text x="54" y="289">0ms</text>
+  </g>
+  <!-- Header -->
+  <text x="40" y="42" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5eead4" letter-spacing="1">ENVIAFLORES · ALTA CONCURRENCIA · 14 DE FEBRERO</text>
+  <text x="40" y="64" font-family="'Inter', sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Optimización MySQL + Redis selectivo + eventos Kafka</text>
+
+  <!-- Before Bar -->
+  <rect x="115" y="102" width="120" height="183" rx="10" fill="url(#bar-old)" stroke="#fbbf24" stroke-opacity="0.6"/>
+  <text x="175" y="92" text-anchor="middle" font-family="'Sora', sans-serif" font-size="22" font-weight="700" fill="#fcd34d">3–4 s</text>
+  <text x="175" y="310" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#94a3b8">Antes (CakePHP)</text>
+
+  <!-- Arrow -->
+  <path d="M 262 195 Q 320 140 375 225" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <polygon points="379,232 368,224 378,218" fill="#38bdf8"/>
+  <rect x="278" y="138" width="94" height="24" rx="12" fill="#0f2536" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="325" y="154" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#7dd3fc">~80% menor</text>
+
+  <!-- After Bar -->
+  <rect x="398" y="242" width="120" height="43" rx="8" fill="url(#bar-new)" stroke="#2dd4bf"/>
+  <text x="458" y="230" text-anchor="middle" font-family="'Sora', sans-serif" font-size="22" font-weight="700" fill="#5eead4">600–800 ms</text>
+  <text x="458" y="310" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#94a3b8">Laravel + FrankenPHP</text>
+
+  <!-- Bottom Architecture Chips -->
+  <g transform="translate(40, 342)" font-family="'JetBrains Mono', monospace" font-size="11.5">
+    <rect x="0" y="0" width="124" height="28" rx="7" fill="#111d29" stroke="#23374c"/>
+    <text x="62" y="18" text-anchor="middle" fill="#e2e8f0">Octane + Redis</text>
+    <rect x="136" y="0" width="126" height="28" rx="7" fill="#111d29" stroke="#23374c"/>
+    <text x="199" y="18" text-anchor="middle" fill="#7dd3fc">Kafka Async</text>
+    <rect x="274" y="0" width="130" height="28" rx="7" fill="#111d29" stroke="#23374c"/>
+    <text x="339" y="18" text-anchor="middle" fill="#5eead4">TDD + Locust</text>
+    <rect x="416" y="0" width="144" height="28" rx="7" fill="#111d29" stroke="#23374c"/>
+    <text x="488" y="18" text-anchor="middle" fill="#fcd34d">Sentry · Grafana</text>
+  </g>
+</svg>
