@@ -237,16 +237,9 @@ Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-ani
 
 ## 🧭 Trayectoria
 
-```mermaid
-timeline
-    2019 : Independiente · Soluciones a medida en PHP y Java, puntos de venta
-    2020 : Kasu · Desarrollador Laravel en aplicaciones financieras y APIs
-    2021 : Panamotors Trucks · Líder técnico de 3 devs · ERP en React
-         : Incognitrade · Panel Vue.js + app móvil (Ionic/Angular → React Native)
-    2023 : Afirma Solutions · Backend Lead en microservicios Laravel + Zoom + Keycloak
-    2024 : EnviaFlores.com · Full Stack · Migración CakePHP → Laravel, Kafka, TDD y AI-First
-    2026 : Plataformas SaaS multi-tenant (ISP, POS), Aurora Mobile y Orbi Code Agents
-```
+<p align="center">
+  <img src="assets/career-timeline.svg" alt="Trayectoria profesional de Fernando Olmos Lovera: 2019 a 2026" width="100%" />
+</p>
 
 - **EnviaFlores.com** · Desarrollador Full Stack · *Jul 2024 – Nov 2026* — Migración de carrito y backend de ventas de alta concurrencia (CakePHP → Laravel + FrankenPHP + Octane), optimización **3–4 s → 600–800 ms** (MySQL, Redis, Kafka), cultura de testing (TDD, Locust, Sentry/Grafana), cultura AI-First (Groq, Codex, Claude) y propuestas arquitectónicas clave.
 - **Afirma Solutions** · Desarrollador Full Stack · *Sep 2023 – Jul 2024* — Liderazgo backend de plataforma de cursos en microservicios PHP/Laravel, integración de Zoom, MySQL, PostgreSQL, Keycloak y Docker.

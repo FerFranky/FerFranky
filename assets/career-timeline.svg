@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 324" width="1160" height="324" role="img" aria-label="Trayectoria profesional de Fernando Olmos Lovera: Independiente 2019, Kasu 2020, Panamotors Trucks 2021, Afirma Solutions 2023, EnviaFlores.com 2024-2026 y plataformas SaaS multi-tenant">
+  <defs>
+    <linearGradient id="tl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b11"/>
+      <stop offset="52%" stop-color="#09151d"/>
+      <stop offset="100%" stop-color="#0a111f"/>
+    </linearGradient>
+    <radialGradient id="tl-glow" cx="84%" cy="52%" r="40%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#060b11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spine" gradientUnits="userSpaceOnUse" x1="126" y1="84" x2="1018" y2="84">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="28%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="78%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="now-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c2527"/>
+      <stop offset="100%" stop-color="#08161a"/>
+    </linearGradient>
+    <clipPath id="tl-clip">
+      <rect width="1160" height="324" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tl-clip)">
+    <rect width="1160" height="324" fill="url(#tl-bg)"/>
+    <rect width="1160" height="324" fill="url(#tl-glow)"/>
+
+    <!-- Subtle diagonal architectural lines -->
+    <g opacity="0.06" stroke="#5eead4" stroke-width="1">
+      <line x1="100" y1="324" x2="400" y2="0"/>
+      <line x1="420" y1="324" x2="720" y2="0"/>
+      <line x1="740" y1="324" x2="1040" y2="0"/>
+    </g>
+
+    <!-- Header bar -->
+    <g transform="translate(32, 24)">
+      <circle cx="8" cy="8" r="4" fill="#2dd4bf"/>
+      <text x="22" y="12" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#5eead4" letter-spacing="1.2">TRAYECTORIA PROFESIONAL · 7+ AÑOS EN PRODUCCIÓN</text>
+      <rect x="814" y="-5" width="282" height="24" rx="12" fill="#0d1c27" stroke="#22384c"/>
+      <text x="955" y="10.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">2019 → 2026 · FULL STACK · LEAD · AI-FIRST</text>
+    </g>
+
+    <!-- Horizontal glowing timeline spine -->
+    <line x1="126" y1="84" x2="1028" y2="84" stroke="url(#spine)" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Vertical stems from spine to cards -->
+    <g stroke-width="1.5" stroke-dasharray="3 3">
+      <line x1="126" y1="92" x2="126" y2="112" stroke="#64748b"/>
+      <line x1="346" y1="92" x2="346" y2="112" stroke="#38bdf8"/>
+      <line x1="566" y1="92" x2="566" y2="112" stroke="#818cf8"/>
+      <line x1="786" y1="92" x2="786" y2="112" stroke="#f59e0b"/>
+      <line x1="1018" y1="92" x2="1018" y2="112" stroke="#2dd4bf"/>
+    </g>
+
+    <!-- Milestone Nodes on Spine -->
+    <g>
+      <!-- 1 -->
+      <circle cx="126" cy="84" r="10" fill="#09131c" stroke="#94a3b8" stroke-width="2"/>
+      <circle cx="126" cy="84" r="4" fill="#cbd5e1"/>
+      <text x="126" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#94a3b8">2019 – 2020</text>
+      <!-- 2 -->
+      <circle cx="346" cy="84" r="10" fill="#091522" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="346" cy="84" r="4" fill="#7dd3fc"/>
+      <text x="346" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#7dd3fc">2020 – 2022</text>
+      <!-- 3 -->
+      <circle cx="566" cy="84" r="10" fill="#101226" stroke="#818cf8" stroke-width="2"/>
+      <circle cx="566" cy="84" r="4" fill="#a5b4fc"/>
+      <text x="566" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#a5b4fc">2021 – 2023</text>
+      <!-- 4 -->
+      <circle cx="786" cy="84" r="10" fill="#1b1409" stroke="#f59e0b" stroke-width="2"/>
+      <circle cx="786" cy="84" r="4" fill="#fcd34d"/>
+      <text x="786" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#fcd34d">2023 – 2024</text>
+      <!-- 5 (Featured) -->
+      <circle cx="1018" cy="84" r="15" fill="#2dd4bf" fill-opacity="0.18"/>
+      <circle cx="1018" cy="84" r="10" fill="#082424" stroke="#2dd4bf" stroke-width="2.4"/>
+      <circle cx="1018" cy="84" r="4.5" fill="#5eead4"/>
+      <text x="1018" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#5eead4">2024 – 2026</text>
+    </g>
+
+    <!-- =====================================================
+         5 CAREER CARDS
+         ===================================================== -->
+    <!-- Card 1: Independiente -->
+    <g transform="translate(28, 112)">
+      <rect width="196" height="142" rx="13" fill="#0b141e" stroke="#253648" stroke-width="1.2"/>
+      <rect width="196" height="3.5" rx="2" fill="#94a3b8"/>
+      <text x="14" y="28" font-family="'Sora', system-ui, sans-serif" font-size="15.5" font-weight="800" fill="#f1f5f9">Independiente</text>
+      <text x="14" y="47" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#94a3b8">Software Developer</text>
+      <text x="14" y="72" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Soluciones a medida en</text>
+      <text x="14" y="88" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">PHP y Java, sistemas POS</text>
+      <text x="14" y="104" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">y mejoras de TI.</text>
+      <rect x="14" y="114" width="106" height="19" rx="5" fill="#132130"/>
+      <text x="67" y="127" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#94a3b8">PHP · Java · POS</text>
+    </g>
+
+    <!-- Card 2: Kasu -->
+    <g transform="translate(244, 112)">
+      <rect width="196" height="142" rx="13" fill="#0b1520" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+      <rect width="196" height="3.5" rx="2" fill="#38bdf8"/>
+      <text x="14" y="28" font-family="'Sora', system-ui, sans-serif" font-size="15.5" font-weight="800" fill="#f1f5f9">Kasu</text>
+      <text x="14" y="47" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#7dd3fc">Laravel Developer</text>
+      <text x="14" y="72" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Aplicaciones financieras</text>
+      <text x="14" y="88" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">y APIs internas para</text>
+      <text x="14" y="104" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">gestión de proyectos.</text>
+      <rect x="14" y="114" width="118" height="19" rx="5" fill="#0d2233"/>
+      <text x="73" y="127" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#7dd3fc">Laravel · APIs REST</text>
+    </g>
+
+    <!-- Card 3: Panamotors Trucks -->
+    <g transform="translate(460, 112)">
+      <rect width="206" height="142" rx="13" fill="#0e1424" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect width="206" height="3.5" rx="2" fill="#818cf8"/>
+      <text x="14" y="28" font-family="'Sora', system-ui, sans-serif" font-size="15.5" font-weight="800" fill="#f1f5f9">Panamotors</text>
+      <text x="14" y="47" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#a5b4fc">Líder Técnico · 3 devs</text>
+      <text x="14" y="72" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">ERP en React, pasarelas</text>
+      <text x="14" y="88" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">e Incognitrade (Vue.js +</text>
+      <text x="14" y="104" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">app Ionic y React Native).</text>
+      <rect x="14" y="114" width="152" height="19" rx="5" fill="#171936"/>
+      <text x="90" y="127" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#c7d2fe">React · Vue · React Native</text>
+    </g>
+
+    <!-- Card 4: Afirma Solutions -->
+    <g transform="translate(686, 112)">
+      <rect width="196" height="142" rx="13" fill="#141312" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect width="196" height="3.5" rx="2" fill="#f59e0b"/>
+      <text x="14" y="28" font-family="'Sora', system-ui, sans-serif" font-size="15.5" font-weight="800" fill="#f1f5f9">Afirma Solutions</text>
+      <text x="14" y="47" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#fcd34d">Full Stack · Backend Lead</text>
+      <text x="14" y="72" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Microservicios Laravel</text>
+      <text x="14" y="88" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">de plataforma de cursos,</text>
+      <text x="14" y="104" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Zoom, Keycloak y Docker.</text>
+      <rect x="14" y="114" width="144" height="19" rx="5" fill="#241b0c"/>
+      <text x="86" y="127" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#fcd34d">Laravel · Zoom · Keycloak</text>
+    </g>
+
+    <!-- Card 5: EnviaFlores.com (Featured) -->
+    <g transform="translate(902, 112)">
+      <rect width="230" height="142" rx="13" fill="url(#now-card)" stroke="#2dd4bf" stroke-opacity="0.8" stroke-width="1.6"/>
+      <rect width="230" height="4" rx="2" fill="#2dd4bf"/>
+      <text x="14" y="28" font-family="'Sora', system-ui, sans-serif" font-size="16" font-weight="800" fill="#ffffff">EnviaFlores.com</text>
+      <text x="14" y="47" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#5eead4">Full Stack · AI-First</text>
+      <text x="14" y="72" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#e2f8f5">Migración CakePHP → Laravel,</text>
+      <text x="14" y="88" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#e2f8f5">Kafka, Redis (3–4s → 600ms),</text>
+      <text x="14" y="104" font-family="'Inter', system-ui, sans-serif" font-size="11.5" fill="#e2f8f5">TDD, Locust y arquitectura.</text>
+      <rect x="14" y="114" width="196" height="19" rx="5" fill="#0d2e2d" stroke="#2dd4bf" stroke-opacity="0.4"/>
+      <text x="112" y="127" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700" fill="#5eead4">FrankenPHP · Kafka · Agentes IA</text>
+    </g>
+
+    <!-- Bottom Current Projects Banner Strip -->
+    <g transform="translate(28, 272)">
+      <rect width="1104" height="34" rx="10" fill="#0a1620" stroke="#1f3747"/>
+      <rect x="7" y="6" width="116" height="22" rx="6" fill="#2dd4bf" fill-opacity="0.18" stroke="#2dd4bf" stroke-opacity="0.6"/>
+      <text x="65" y="20.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#5eead4">2026 · HOY</text>
+      <text x="140" y="20.5" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">
+        Plataformas SaaS multi-tenant (<tspan fill="#5eead4" font-weight="700">ISP ~90 %</tspan>, <tspan fill="#7dd3fc" font-weight="700">POS</tspan>)  ·  <tspan fill="#a5b4fc" font-weight="700">Aurora Mobile</tspan>  ·  <tspan fill="#fcd34d" font-weight="700">Orbi Code Agents</tspan>  ·  <tspan fill="#94a3b8">Radar Mazahua &amp; Orbi CV</tspan>
+      </text>
+    </g>
+
+    <!-- Crisp outer frame -->
+    <rect x="1" y="1" width="1158" height="322" rx="17" fill="none" stroke="#1d3244" stroke-width="1.8"/>
+  </g>
+</svg>
