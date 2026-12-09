@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://ferfranky.github.io/">
+  <a href="https://ferfranky.github.io/" target="_blank" rel="noopener noreferrer">
     <img src="assets/banner.svg" alt="Fernando Olmos Lovera — AI Agents &amp; Automation, Senior Software Engineer, Full Stack &amp; Back-End (PHP / Laravel), Technical Lead" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Portafolio — ferfranky.github.io" height="32" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="32" /></a>&nbsp;
-  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Email — fol9602@gmail.com" height="32" /></a>&nbsp;
+  <a href="https://ferfranky.github.io/" target="_blank" rel="noopener noreferrer"><img src="assets/btn-portfolio.svg" alt="Portafolio — ferfranky.github.io" height="32" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/" target="_blank" rel="noopener noreferrer"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="32" /></a>&nbsp;
+  <a href="mailto:fol9602@gmail.com" target="_blank" rel="noopener noreferrer"><img src="assets/btn-email.svg" alt="Email — fol9602@gmail.com" height="32" /></a>&nbsp;
   <img src="assets/btn-status.svg" alt="Disponible — Remoto e híbrido" height="32" />
 </p>
 
@@ -37,7 +37,7 @@ Ingeniero en Sistemas Computacionales con **más de 7 años de experiencia** dis
     </td>
     <td width="50%" valign="top">
       <b>👥 Liderazgo técnico e investigación</b><br/><br/>
-      Lideré a <b>3 desarrolladores</b> en <b>Panamotors Trucks</b> (ERP en React + <b>Incognitrade</b> en Vue.js y app móvil Ionic/React Native) y soy coautor de una <a href="https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf">publicación científica en Deep Learning (CNN, 2019)</a>.
+      Lideré a <b>3 desarrolladores</b> en <b>Panamotors Trucks</b> (ERP en React + <b>Incognitrade</b> en Vue.js y app móvil Ionic/React Native) y soy coautor de una <a href="https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf" target="_blank" rel="noopener noreferrer">publicación científica en Deep Learning (CNN, 2019)</a>.
     </td>
   </tr>
 </table>
@@ -185,7 +185,7 @@ Proyecto de `CodeWave-Innovations/ISP` actualmente en beta. **Implementé aproxi
 ### 🎬 Estudio de videos animados con agentes · Fork para Codex y Antigravity
 `JavaScript` `Node.js` `Python` `FFmpeg` `Playwright` `Codex` `Antigravity`
 
-Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-animados-2d-app)) que adapta una herramienta originalmente diseñada para Claude, permitiéndole operar también con **Codex** y **Antigravity** en Windows, con generación por partes, recuperación de tomas de IA y nuevos estilos visuales (incluido terror).
+Fork privado (<a href="https://github.com/FerFranky/videos-animados-2d-app" target="_blank" rel="noopener noreferrer">`videos-animados-2d-app`</a>) que adapta una herramienta originalmente diseñada para Claude, permitiéndole operar también con **Codex** y **Antigravity** en Windows, con generación por partes, recuperación de tomas de IA y nuevos estilos visuales (incluido terror).
 
 <p align="center">
   <img src="assets/estudio-terror-bosque.jpg" width="24%" alt="Fotograma real: estilo de terror en bosque nocturno" />
@@ -202,28 +202,28 @@ Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-ani
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://radarmazahua.com/"><img src="assets/radar-mazahua.jpg" alt="Radar Mazahua en producción" /></a>
-      <h3>📰 <a href="https://radarmazahua.com/">Radar Mazahua</a> · En producción</h3>
+      <a href="https://radarmazahua.com/" target="_blank" rel="noopener noreferrer"><img src="assets/radar-mazahua.jpg" alt="Radar Mazahua en producción" /></a>
+      <h3>📰 <a href="https://radarmazahua.com/" target="_blank" rel="noopener noreferrer">Radar Mazahua</a> · En producción</h3>
       <p>Plataforma regional de noticias en <b>monolito modular Laravel</b>. Ingiere fuentes RSS, redacta notas asistidas con <b>Groq</b> y automatiza la publicación con el agente <b>Muse</b>.</p>
       <sub><code>Laravel</code> <code>Groq</code> <code>RSS</code> <code>Muse</code> <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://cv.orbi-space.com/"><img src="assets/orbi-cv.jpg" alt="Orbi CV en beta" /></a>
-      <h3>📄 <a href="https://cv.orbi-space.com/">Orbi CV</a> · En beta</h3>
+      <a href="https://cv.orbi-space.com/" target="_blank" rel="noopener noreferrer"><img src="assets/orbi-cv.jpg" alt="Orbi CV en beta" /></a>
+      <h3>📄 <a href="https://cv.orbi-space.com/" target="_blank" rel="noopener noreferrer">Orbi CV</a> · En beta</h3>
       <p>Micro-SaaS con <b>arquitectura hexagonal estricta (PHP 8.3+)</b>. Recopila la trayectoria del usuario por <b>WhatsApp y Telegram</b> (texto o notas de voz) y genera CVs optimizados para filtros ATS con <b>Groq</b> y pagos con Mercado Pago.</p>
       <sub><code>PHP 8.3</code> <code>Hexagonal</code> <code>Groq</code> <code>WhatsApp/Telegram</code> <code>Mercado Pago</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.ferfranky.foodballgo"><img src="assets/foodball-site.jpg" alt="Foodball Go — videojuego publicado en Google Play" /></a>
-      <h3>⚽ <a href="https://play.google.com/store/apps/details?id=com.ferfranky.foodballgo">Foodball Go</a> · Google Play</h3>
-      <p>Videojuego arcade de fútbol desarrollado en <b>Godot 4</b> con asistencia de agentes de IA. <b>Publicado en <a href="https://play.google.com/store/apps/details?id=com.ferfranky.foodballgo">Google Play</a></b> y recibiendo actualizaciones activas (<a href="https://ferfranky.github.io/foodball-go-site/">sitio oficial ↗</a>).</p>
+      <a href="https://play.google.com/store/apps/details?id=com.ferfranky.foodballgo" target="_blank" rel="noopener noreferrer"><img src="assets/foodball-site.jpg" alt="Foodball Go — videojuego publicado en Google Play" /></a>
+      <h3>⚽ <a href="https://play.google.com/store/apps/details?id=com.ferfranky.foodballgo" target="_blank" rel="noopener noreferrer">Foodball Go</a> · Google Play</h3>
+      <p>Videojuego arcade de fútbol desarrollado en <b>Godot 4</b> con asistencia de agentes de IA. <b>Publicado en <a href="https://play.google.com/store/apps/details?id=com.ferfranky.foodballgo" target="_blank" rel="noopener noreferrer">Google Play</a></b> y recibiendo actualizaciones activas (<a href="https://ferfranky.github.io/foodball-go-site/" target="_blank" rel="noopener noreferrer">sitio oficial ↗</a>).</p>
       <sub><code>Godot 4</code> <code>GDScript</code> <code>Android</code> <code>AI-Assisted</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.ferfrankydev.geotracex"><img src="assets/geotracex-feature.png" alt="GeoTraceX — app Android en Google Play" /></a>
-      <h3>📍 <a href="https://play.google.com/store/apps/details?id=com.ferfrankydev.geotracex">GeoTraceX</a> · Google Play</h3>
+      <a href="https://play.google.com/store/apps/details?id=com.ferfrankydev.geotracex" target="_blank" rel="noopener noreferrer"><img src="assets/geotracex-feature.png" alt="GeoTraceX — app Android en Google Play" /></a>
+      <h3>📍 <a href="https://play.google.com/store/apps/details?id=com.ferfrankydev.geotracex" target="_blank" rel="noopener noreferrer">GeoTraceX</a> · Google Play</h3>
       <p>App Android publicada en Google Play para medir terrenos en campo mediante GPS. Dibuja el plano interactivo, registra coordenadas y calcula <b>área y perímetro en tiempo real</b>.</p>
       <sub><code>React Native</code> <code>Expo</code> <code>GPS</code> <code>Android</code></sub>
     </td>
@@ -231,7 +231,7 @@ Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-ani
 </table>
 
 - **⚙️ Orbi Code Agents** *(privado)* · CLI reutilizable para canonizar, implementar con Codex y validar incidencias de GitHub en entornos aislados con evidencia.
-- **🧱 [Clean Architecture Example](https://github.com/FerFranky/clean-architecture-example)** *(público)* · Ejemplo en Laravel con casos de uso, interfaces, repositorios e inyección de dependencias.
+- **🧱 <a href="https://github.com/FerFranky/clean-architecture-example" target="_blank" rel="noopener noreferrer">Clean Architecture Example</a>** *(público)* · Ejemplo en Laravel con casos de uso, interfaces, repositorios e inyección de dependencias.
 
 ---
 
@@ -252,11 +252,11 @@ Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-ani
 ## 🎓 Formación, certificaciones y publicación científica
 
 - **Ingeniería en Sistemas Computacionales** · Tecnológico de Estudios Superiores de Jocotitlán (2014 – 2018) · Especialidad en Redes de Computadoras y Sistemas Distribuidos.
-- 📄 **Publicación científica (2019):** Coautor de [*"Clasificador de plantas medicinales por medio de Deep Learning"*](https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf), *Research in Computing Science*, 148(7), pp. 65–78, 2019 — clasificación de imágenes con redes neuronales convolucionales (CNN).
+- 📄 **Publicación científica (2019):** Coautor de <a href="https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf" target="_blank" rel="noopener noreferrer">*"Clasificador de plantas medicinales por medio de Deep Learning"*</a>, *Research in Computing Science*, 148(7), pp. 65–78, 2019 — clasificación de imágenes con redes neuronales convolucionales (CNN).
 - **Certificaciones verificadas (Google / Coursera / Credly, 2026):**
-  - [Google AI Fundamentals — Badge Credly ↗](https://www.credly.com/go/XhqW9sI8) · [Certificado Coursera ↗](https://coursera.org/verify/AG55MJLBY2KK)
-  - [Google AI for Research and Insights ↗](https://coursera.org/verify/RYTLR2YIPVD4) · [Google AI for Brainstorming and Planning ↗](https://coursera.org/verify/BH32BXGX9D8V)
-  - [Google AI for Writing and Communicating ↗](https://coursera.org/verify/0W949XOCIDCJ) · [Google AI for Content Creation ↗](https://coursera.org/verify/KDX4NUAV2NAU)
+  - <a href="https://www.credly.com/go/XhqW9sI8" target="_blank" rel="noopener noreferrer">Google AI Fundamentals — Badge Credly ↗</a> · <a href="https://coursera.org/verify/AG55MJLBY2KK" target="_blank" rel="noopener noreferrer">Certificado Coursera ↗</a>
+  - <a href="https://coursera.org/verify/RYTLR2YIPVD4" target="_blank" rel="noopener noreferrer">Google AI for Research and Insights ↗</a> · <a href="https://coursera.org/verify/BH32BXGX9D8V" target="_blank" rel="noopener noreferrer">Google AI for Brainstorming and Planning ↗</a>
+  - <a href="https://coursera.org/verify/0W949XOCIDCJ" target="_blank" rel="noopener noreferrer">Google AI for Writing and Communicating ↗</a> · <a href="https://coursera.org/verify/KDX4NUAV2NAU" target="_blank" rel="noopener noreferrer">Google AI for Content Creation ↗</a>
 - **Formación complementaria adicional:** Google AI for App Building y Google AI for Data Analysis (Coursera, 2026) · Introduction to GitHub Copilot (Microsoft Learn) · Angular: From Zero to Expert (Udemy, 2024) · Fundamentos de Arquitectura de Software (Platzi, 2022).
 
 ---
@@ -271,7 +271,7 @@ Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-ani
 - **EnviaFlores.com (Jul 2024 – Nov 2026):** Contributed from inception to production in migrating the high-concurrency sales backend and cart rules from CakePHP to Laravel microservices (FrankenPHP + Octane) ahead of Valentine's Day. Optimized MySQL queries/indexes, introduced selective Redis caching and Kafka async events — **reducing specific processes from 3–4 s to 600–800 ms**. Championed **testing culture** (TDD, Locust load testing, HTTP smoke tests), **AI-First engineering** (Groq, Codex, Claude), and key architectural proposals for scalability.
 - **Multi-Tenant SaaS & Mobile:** Built **~90 %** of a multi-tenant **ISP platform** (beta — Laravel 13, Vue 3, Spatie Multitenancy, PostgreSQL, Redis, Cloudflare, Playwright E2E), contributed to a multi-tenant **POS** and its React Native base, and am developing the **Aurora Trading** mobile app in React Native / TypeScript.
 - **Leadership & Earlier Work:** Led a team of 3 developers at **Panamotors Trucks** (React automotive ERP + Incognitrade Vue.js course platform and Ionic/React Native mobile apps) and led Laravel microservices backend with Zoom & Keycloak at **Afirma Solutions (Sep 2023 – Jul 2024)**.
-- **AI Products & Research:** Creator of **Orbi Code Agents** (3-stage CLI orchestrator), **Radar Mazahua** (production), **Orbi CV** (beta, hexagonal PHP 8.3), **Foodball Go** & **GeoTraceX** (Google Play), and co-author of a [**2019 Deep Learning CNN paper**](https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf) (*Research in Computing Science*, 148(7), pp. 65–78).
+- **AI Products & Research:** Creator of **Orbi Code Agents** (3-stage CLI orchestrator), **Radar Mazahua** (production), **Orbi CV** (beta, hexagonal PHP 8.3), **Foodball Go** & **GeoTraceX** (Google Play), and co-author of a <a href="https://rcs.cic.ipn.mx/2019_148_7/Clasificador%20de%20plantas%20medicinales%20por%20medio%20de%20Deep%20Learning.pdf" target="_blank" rel="noopener noreferrer">**2019 Deep Learning CNN paper**</a> (*Research in Computing Science*, 148(7), pp. 65–78).
 
 </details>
 
@@ -282,11 +282,11 @@ Fork privado ([`videos-animados-2d-app`](https://github.com/FerFranky/videos-ani
 **Disponible para oportunidades remotas e híbridas** como Senior Software Engineer, AI Agents / Automation Engineer, Back-End / Full Stack o Technical Lead.
 
 <p align="center">
-  <a href="https://ferfranky.github.io/"><img src="assets/btn-portfolio.svg" alt="Explorar Portafolio Interactivo" height="32" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/"><img src="assets/btn-linkedin.svg" alt="Conectar en LinkedIn" height="32" /></a>&nbsp;
-  <a href="mailto:fol9602@gmail.com"><img src="assets/btn-email.svg" alt="Escribir Correo" height="32" /></a>
+  <a href="https://ferfranky.github.io/" target="_blank" rel="noopener noreferrer"><img src="assets/btn-portfolio.svg" alt="Explorar Portafolio Interactivo" height="32" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/fernando-olmos-lovera-09547b183/" target="_blank" rel="noopener noreferrer"><img src="assets/btn-linkedin.svg" alt="Conectar en LinkedIn" height="32" /></a>&nbsp;
+  <a href="mailto:fol9602@gmail.com" target="_blank" rel="noopener noreferrer"><img src="assets/btn-email.svg" alt="Escribir Correo" height="32" /></a>
 </p>
 
-<sub>Estado de México · Español nativo · Inglés técnico · <a href="mailto:fol9602@gmail.com">fol9602@gmail.com</a></sub>
+<sub>Estado de México · Español nativo · Inglés técnico · <a href="mailto:fol9602@gmail.com" target="_blank" rel="noopener noreferrer">fol9602@gmail.com</a></sub>
 
 </div>
