@@ -85,25 +85,34 @@ Integro agentes de IA como un **flujo de ingeniería estructurado, reproducible 
 
 ## 🛠️ Stack técnico
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,flask,java,nodejs&theme=dark" alt="Back-End: PHP, Laravel, Python, Django, Flask, Java, Node.js" /><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,angular,tailwind&theme=dark" alt="Front-End y móvil: TypeScript, JavaScript, Vue.js, React, React Native, Angular, Tailwind CSS" /><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,docker,cloudflare,git,githubactions&theme=dark" alt="Datos e infraestructura: MySQL, PostgreSQL, Redis, Kafka, Docker, Cloudflare, Git, GitHub Actions" /><br/>
-  <img src="https://skillicons.dev/icons?i=grafana,sentry,godot&theme=dark" alt="Observabilidad y motores: Grafana, Sentry, Godot" />
-</p>
-
-**IA, testing y arquitectura:**
-
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-0F172A?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-14B8A6?style=flat-square&logoColor=white)
-![FrankenPHP + Octane](https://img.shields.io/badge/FrankenPHP_%2B_Octane-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![React Native + Expo](https://img.shields.io/badge/React_Native_%2B_Expo-0EA5E9?style=flat-square&logo=react&logoColor=white)
-![TDD + PHPUnit](https://img.shields.io/badge/TDD_%2B_PHPUnit-10B981?style=flat-square&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Locust](https://img.shields.io/badge/Locust-F59E0B?style=flat-square&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⚙️ Back-End y Eventos</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=php,laravel,py,django,flask,java,nodejs&perline=7&theme=dark" alt="PHP, Laravel, Python, Django, Flask, Java, Node.js" /><br/><br/>
+      <sub><code>FrankenPHP</code> <code>Octane</code> <code>CakePHP</code> <code>REST APIs</code> <code>Microservicios</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>🎨 Front-End y Móvil</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=ts,js,vue,react,angular,tailwind,godot&perline=7&theme=dark" alt="TypeScript, JavaScript, Vue.js, React, Angular, Tailwind, Godot" /><br/><br/>
+      <sub><code>Inertia</code> <code>React Native</code> <code>Expo</code> <code>Ionic</code> <code>GDScript</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🗄️ Datos, Infraestructura y Observabilidad</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,docker,cloudflare,grafana,sentry&perline=8&theme=dark" alt="MySQL, PostgreSQL, Redis, Kafka, Docker, Cloudflare, Grafana, Sentry" /><br/><br/>
+      <sub><code>Git</code> <code>GitHub Actions</code> <code>Keycloak</code> <code>Spatie Multitenancy</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>🤖 IA, Agentes y Calidad</b><br/><br/>
+      <b>Agentes y LLMs:</b><br/>
+      <sub><code>Groq</code> <code>OpenAI Codex</code> <code>Claude</code> <code>Antigravity</code> <code>Orbi Code Agents</code></sub><br/><br/>
+      <b>Testing y QA:</b><br/>
+      <sub><code>TDD</code> <code>PHPUnit</code> <code>Playwright</code> <code>Locust</code> <code>Smoke HTTP</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
