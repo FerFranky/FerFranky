@@ -230,6 +230,15 @@ Fork privado (<a href="https://github.com/FerFranky/videos-animados-2d-app" targ
   </tr>
 </table>
 
+### 🚀 Orbi Pilot · App de escritorio para Windows (Código abierto)
+`Python` `Tkinter` `SQLite` `PyInstaller` `Inno Setup`
+
+Lanzador de proyectos con doble click: abre PowerShell en la carpeta del proyecto con la **terminal de IA que elijas** (Claude Code, Codex, Gemini, Copilot, Aider, Qwen o Antigravity) en modo normal o acceso completo. Incluye modo claro/oscuro, búsqueda en vivo e instalador propio. <a href="https://github.com/FerFranky/orbi-pilot" target="_blank" rel="noopener noreferrer">Código ↗</a> · <a href="https://github.com/FerFranky/orbi-pilot/releases/latest" target="_blank" rel="noopener noreferrer">Descargar instalador ↗</a> *(sin firma comercial, SmartScreen puede avisar)*
+
+<p align="center">
+  <a href="https://github.com/FerFranky/orbi-pilot" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/FerFranky/orbi-pilot/main/docs/screenshot-dark.png" alt="Orbi Pilot: lista de proyectos con terminal de IA por proyecto" width="70%" /></a>
+</p>
+
 - **⚙️ Orbi Code Agents** *(privado)* · CLI reutilizable para canonizar, implementar con Codex y validar incidencias de GitHub en entornos aislados con evidencia.
 - **🧱 <a href="https://github.com/FerFranky/clean-architecture-example" target="_blank" rel="noopener noreferrer">Clean Architecture Example</a>** *(público)* · Ejemplo en Laravel con casos de uso, interfaces, repositorios e inyección de dependencias.
 
